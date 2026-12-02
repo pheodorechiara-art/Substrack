@@ -1,0 +1,30 @@
+tanggal,merchant,deskripsi,nominal,status_data
+2026-06-05,Netflix,Pembayaran langganan Netflix Standard,150000,SIMULASI
+2026-07-05,Netflix,Pembayaran langganan Netflix Standard,150000,SIMULASI
+2026-08-05,Netflix,Pembayaran langganan Netflix Standard,170000,SIMULASI
+2026-09-05,Netflix,Pembayaran langganan Netflix Standard,170000,SIMULASI
+2026-10-05,Netflix,Pembayaran langganan Netflix Standard,186000,SIMULASI
+2026-11-05,Netflix,Pembayaran langganan Netflix Standard,186000,SIMULASI
+2026-06-12,Spotify,Pembayaran langganan Spotify Premium,74900,SIMULASI
+2026-07-12,Spotify,Pembayaran langganan Spotify Premium,74900,SIMULASI
+2026-08-13,Spotify,Pembayaran langganan Spotify Premium,74900,SIMULASI
+2026-09-12,Spotify,Pembayaran langganan Spotify Premium,85900,SIMULASI
+2026-10-12,Spotify,Pembayaran langganan Spotify Premium,85900,SIMULASI
+2026-11-12,Spotify,Pembayaran langganan Spotify Premium,85900,SIMULASI
+2026-08-20,Cloud Storage,Langganan penyimpanan cloud 2 TB,159000,SIMULASI
+2026-09-20,Cloud Storage,Langganan penyimpanan cloud 2 TB,159000,SIMULASI
+2026-10-20,Cloud Storage,Langganan penyimpanan cloud 2 TB,149000,SIMULASI
+2026-11-20,Cloud Storage,Langganan penyimpanan cloud 2 TB,149000,SIMULASI
+2026-08-01,Fitness App,Langganan aplikasi fitness bulanan,99000,SIMULASI
+2026-09-01,Fitness App,Langganan aplikasi fitness bulanan,99000,SIMULASI
+2026-10-01,Fitness App,Langganan aplikasi fitness bulanan,129000,SIMULASI
+2026-11-01,Fitness App,Langganan aplikasi fitness bulanan,129000,SIMULASI
+2026-09-15,Productivity Suite,Langganan produktivitas paket Pro,129000,SIMULASI
+2026-10-15,Productivity Suite,Langganan produktivitas paket Pro,129000,SIMULASI
+2026-11-15,Productivity Suite,Langganan produktivitas paket Pro,119000,SIMULASI
+2026-10-03,Warung Makan Sederhana,Pembelian makan siang,38000,SIMULASI
+2026-10-19,Warung Makan Sederhana,Pembelian makan siang,52000,SIMULASI
+2026-11-07,Warung Makan Sederhana,Pembelian makan siang,41000,SIMULASI
+2026-09-09,Toko Buku,Pembelian buku sekali bayar,120000,SIMULASI
+2026-11-10,Ojek Online,Perjalanan ojek online,27500,SIMULASI
+2026-11-11,Ojek Online,Perjalanan ojek online,31000,SIMULASI
